@@ -13,6 +13,10 @@ Patients do their physiotherapy exercises in front of a webcam. MediaPipe tracks
 - **Camera checks before counting:** stand side-on or facing the camera (as the exercise needs), the plan's side towards the camera, and the right arm. Reps are not counted until this is right, and the screen says what to fix.
 - **Named mistakes:** body leaning, elbow bent, upper arm moving, chest dropping, too fast, not reaching the goal. Shown live, after every rep, and as tips on the result screen.
 
+🌐 **Live Demo:** [PhysioPlay](https://project-physioplay.vercel.app/home)
+
+🖥️ **Backend API:** https://physioplay-backend.onrender.com
+
 ## Run it (Mac)
 
 Backend (first time):
