@@ -1,6 +1,6 @@
 # PhysioPlay — physio exercises as games
 
-Patients do their physiotherapy exercises in front of a webcam. MediaPipe tracks the body, the joint angle moves a mini-game, and an ML model (or form rules) scores every rep.
+Patients do their physiotherapy exercises in front of a webcam. MediaPipe tracks the body, the joint angle moves a mini-game, and an ML model (or form rules) scores every rep..
 
 **Two roles (medical validation):**
 - **Physiotherapist** signs up, adds patients (name + PIN), and prescribes each patient's recovery plan: body area, side, diagnosis notes, and for every exercise the reps, sets, target range and an instruction. They can edit, add or remove exercises, finish a plan, start a new plan, reset a PIN, send encouragement, and see alerts (pain 6+, missed days, lowered target) and every patient's progress.
